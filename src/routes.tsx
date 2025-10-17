@@ -2,7 +2,7 @@ import { useState } from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import Menu from "./componentes/Sidebar";
-import Forms from "./pages/Home/Form";
+import Forms from "./pages/Form";
 import Metricas from "./pages/Metricas";
 
 const AppRoutes = () => {
